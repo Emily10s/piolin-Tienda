@@ -1,0 +1,124 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #fff8e1;
+}
+
+/* BIENVENIDA */
+.bienvenida {
+  background: linear-gradient(#fff9c4, #ffe082);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.welcome-box {
+  background: white;
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+/* LOGOS */
+.logo {
+  width: 60px;
+  height: auto;
+}
+
+.logo-grande {
+  width: 150px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+/* NAVBAR */
+.bg-pastel {
+  background: linear-gradient(90deg, #fff1a8, #ffd59e);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  color: #ff9800;
+}
+
+/* BOTÓN ENVÍOS */
+.btn-envios {
+  background-color: #ff9800;
+  color: white;
+  font-weight: bold;
+  border-radius: 25px;
+  padding: 8px 18px;
+}
+
+/* TEXTO EN MOVIMIENTO */
+.marquee {
+  background: #ffe082;
+  color: #e65100;
+  font-weight: bold;
+  padding: 10px;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.marquee span {
+  display: inline-block;
+  animation: mover 12s linear infinite;
+}
+
+@keyframes mover {
+  from { transform: translateX(100%); }
+  to { transform: translateX(-100%); }
+}
+
+/* TARJETAS */
+.card {
+  border-radius: 20px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-body {
+  background-color: #fff3cd;
+  border-radius: 0 0 20px 20px;
+}
+
+/* CONTACTOS */
+.contactos {
+  background: linear-gradient(#ffe0b2, #ffcc80);
+  padding: 30px;
+  border-radius: 20px;
+}
+
+/* CHATBOT */
+#chatbot {
+  position: fixed;
+  bottom: 15px;
+  right: 15px;
+  width: 280px;
+  background: #fffde7;
+  border-radius: 20px;
+  border: 3px solid #ffca28;
+}
+
+#chat-header {
+  background: #ffca28;
+  padding: 12px;
+  text-align: center;
+  font-weight: bold;
+}
+
+#chat-body {
+  height: 180px;
+  overflow-y: auto;
+  padding: 8px;
+}
+
+#chat-input {
+  width: 100%;
+  border: none;
+  padding: 8px;
+}
